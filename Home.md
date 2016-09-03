@@ -8,11 +8,13 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Assertion](assertion)
 * [Try and Catch Blocks](tryAndCatch)
 * [Annotations](annotations)
+* [OO Design concepts](design concepts)
 * [Inheritance](inheritance)
 * [Garbage Collection](garbage collection)
 * [Inner Class](inner class)
 * [Lambda Expression](lambda expression)
 * [Java Stream API](stream api)
+
 
 
 
