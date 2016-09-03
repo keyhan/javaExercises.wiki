@@ -26,3 +26,7 @@ public class MyResources extends ListResourceBundle {
      }
  }
 ```
+
+# Calendar
+
+Calendar is an abstract class, its static getInstance(xxx) methods could be used to instantiate it.
