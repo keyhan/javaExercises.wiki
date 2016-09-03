@@ -3,6 +3,14 @@
 ```java
 public void foo() {
 String bar;
-system.out.println(bar) // The code breaks here.
+System.out.println(bar) // The code breaks here.
 }
+```
+
+# String Pool
+Java optimises by pointing all String variables holding same value to the same memory address. Since String is immutable this address is never overwritten until garbage collected.
+```java
+String s = "a" + "bc";
+String t = "ab" + "c";
+System.out.println(s == t); // Returns true
 ```
