@@ -1,5 +1,5 @@
 # Keywords
-* Synchronized makes methods or block of code thread safe by locking them when called by one thread, the lock is removed when call has finished.
+* **Synchronized** makes methods or block of code thread safe by locking them when called by one thread, the lock is removed when call has finished.
 * **volatile**: like synchronized but for variables and only for reading (lazy read), indicates that a thread must reconcile its working copy of the field with the master copy every time it accesses the variable. If volatile is not used then you cannot be sure that the value is read is the current value, could be cached.
 
 # Thread methods and actions
