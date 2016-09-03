@@ -11,4 +11,5 @@ default access (no privacy keyword chosen) makes a member accessible only to cla
 * **final**: makes it impossible to extend a class, when applied to a method it prevents a method from being overridden in a subclass, when applied to a variable it makes it impossible to re-initialize a variable once it has been initialised
 * **abstract**: declares a method that has not been implemented.
 * **transient**: indicates that a variable is not part of the persistent state of an object. It is not included in serialization of the object.
+* **static**: Used to declare a field, method, or inner class as a class field. Classes maintain one copy of class fields regardless of how many instances exist of that class. static also is used to define a method as a class method. Class methods are bound to the class instead of to a specific instance, and can only operate on class fields. (Classes and interfaces declared as static members of another class or interface are actually top-level classes and are not inner classes.)
 * ~~friend~~: Is not a keyword
