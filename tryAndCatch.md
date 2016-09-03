@@ -12,3 +12,16 @@ static String readFirstLineFromFile(String path) throws IOException {
     }
 }
 ```
+
+If you don't use the try-with-resources, then you have to use finally to close the resource
+```java
+static String readFirstLineFromFileWithFinallyBlock(String path)
+                                                     throws IOException {
+    BufferedReader br = new BufferedReader(new FileReader(path));
+    try {
+        return br.readLine();
+    } finally {
+        if (br != null) br.close();
+    }
+}
+``` 
