@@ -1,6 +1,6 @@
 Welcome to the javaExercises wiki! Here I will document different Parts of Java I find useful for a developer.
 * [Keywords](keywords)
-* [Multi threading](multit-hreading)
+* [Multi threading](multi-hreading)
 * [Operands](operands)
 * [Constructor & Initialization](constructor and initialization)
 * [Primitive Types](primitives)
