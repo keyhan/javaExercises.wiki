@@ -3,6 +3,14 @@
 * The “==” Operator compares the memory locations, which is never same for different objects whereas equals() compares the contents
 * By contract, if two objects are equivalent according to the equals() method, then the hashCode() method must evaluate them to be ==.
 * The “=” operand will get its meaning the first time used if a string starts before the operand then concat will be done otherwise a mathematical +. If digit starts and finish with string then the last “+” will concat all the rest will be mathematical +.
+* The ++i increments i by one and returns the new value
+* The i++ increments i by one but returns the old value
+
+```java
+int i = 5;
+System.out.println(++i); //i is now 6 and Prints 6
+System.out.println(i++); //i is now 7 but Prints 6
+```
 
 # Bitwise Operands
 Using the bitwise operator can circumvent short-circuiting behavior:
