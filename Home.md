@@ -9,6 +9,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Try and Catch Blocks](tryAndCatch)
 * [Annotations](annotations)
 * [OO Design concepts](design concepts)
+* [API](API)
 * [Inheritance](inheritance)
 * [Garbage Collection](garbage collection)
 * [Inner Class](inner class)
