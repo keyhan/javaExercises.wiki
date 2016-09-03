@@ -10,5 +10,5 @@
 default access (no privacy keyword chosen) makes a member accessible only to classes in the same package.
 * **final**: makes it impossible to extend a class, when applied to a method it prevents a method from being overridden in a subclass, when applied to a variable it makes it impossible to re-initialize a variable once it has been initialised
 * **abstract**: declares a method that has not been implemented.
-* **transient**: indicates that a variable is not part of the persistent state of an object.
+* **transient**: indicates that a variable is not part of the persistent state of an object. It is not included in serialization of the object.
 * ~~friend~~: Is not a keyword
