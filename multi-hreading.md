@@ -4,9 +4,9 @@
 # Thread methods and actions
 * Method threadX.join() method makes the current thread to wait for threadX finish and then continue.
 * A thread becomes the owner of the object's monitor in one of three ways:
-..* By executing a synchronized instance method of that object.
-..* By executing the body of a synchronized statement that synchronizes on the object.
-..* For objects of type Class, by executing a synchronized static method of that class.
+    * By executing a synchronized instance method of that object.
+    * By executing the body of a synchronized statement that synchronizes on the object.
+    * For objects of type Class, by executing a synchronized static method of that class.
 * The java.lang.Thread.yield() method causes the currently executing thread object to  temporarily pause and allow other threads to execute.
 * The java.lang.Thread.start() method causes this thread to begin execution,  the Java Virtual Machine calls the run method of this thread. The result is that two threads are running concurrently:
 The current thread (which returns from the call to the start method) and the other thread (which executes its run method).
@@ -18,10 +18,10 @@ The current thread (which returns from the call to the start method) and the oth
 
 # Object methods
 * The java.lang.Object.notify() wakes up a single thread that is waiting on this object's monitor.
-..* If any threads are waiting on this object, one of them is chosen to be awakened.
-..* The choice is arbitrary and occurs at the discretion of the implementation.
-..* A thread waits on an object's monitor by calling one of the wait methods.
-..* This method should only be called by a thread that is the owner of this object's monitor.
+    * If any threads are waiting on this object, one of them is chosen to be awakened.
+    * The choice is arbitrary and occurs at the discretion of the implementation.
+    * A thread waits on an object's monitor by calling one of the wait methods.
+    * This method should only be called by a thread that is the owner of this object's monitor.
 * Method notifyAll() is called from synchronized block
 * To call wait() the thread must own its lock on the object
 * A wait can be "woken up" by another process calling notify on the monitor which is being waited on whereas a sleep cannot. Also a wait (and notify) must be in a block synchronized on the monitor object whereas sleep does not. Another point is that you call wait on Object itself (you wait on an object's monitor) whereas you call sleep on Thread.
