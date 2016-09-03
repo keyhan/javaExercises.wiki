@@ -7,7 +7,6 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Arrays](arrays)
 * [Assertion](assertion)
 * [Try and Catch Blocks](tryAndCatch)
-* [Exceptions](exceptions)
 * [Annotations](annotations)
 * [Inheritance](inheritance)
 * [Garbage Collection](garbage collection)
