@@ -15,6 +15,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Inner Class](inner class)
 * [Lambda Expression](lambda expression)
 * [Java Stream API](stream api)
+* [General](general)
 
 
 
