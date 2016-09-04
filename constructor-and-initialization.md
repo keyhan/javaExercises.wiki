@@ -10,3 +10,7 @@
 * The initial value of a local variable of type String that is not explicitly initialized and which is defined in a member function of a class must be explicitly assigned.
 * A Boolean is set to false if initialized with no particular value.
 * Preferred String initialization String str = "Welcome to Java Programming"
+
+## Instance Initialization Block
+* Is used to initialize the instance data member. It run each time when object of the class is created.
+* Instance itialization blocks are useful if you want to have some code run regardless of which constructor is used or if you want to do some instance initialization for anonymous classes.
