@@ -14,3 +14,6 @@ String s = "a" + "bc";
 String t = "ab" + "c";
 System.out.println(s == t); // Returns true
 ```
+
+# Classes
+* Class does not need to be implemented as public, it could be package default and accessed only in the package.
