@@ -8,7 +8,7 @@ System.out.println(bar) // The code breaks here.
 ```
 
 # String Pool
-Java optimises by pointing all String variables holding same value to the same memory address. Since String is immutable this address is never overwritten until garbage collected.
+Basically, a string intern pool allows a runtime to save memory by preserving immutable strings in a pool so that areas of the application can reuse instances of common strings instead of creating multiple instances of it. Since String is immutable this address is never overwritten until garbage collected.
 ```java
 String s = "a" + "bc";
 String t = "ab" + "c";
