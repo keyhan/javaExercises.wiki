@@ -17,3 +17,10 @@ System.out.println(s == t); // Returns true
 
 # Classes
 * Class does not need to be implemented as public, it could be package default and accessed only in the package.
+
+
+# Access Modifiers
+* **public**: can be access from everywhere.
+* **private**: can be accessed only within the class.
+* **protected**: can be accessed only within the class, its sub-classes and classes in the same package .
+* **package private**: No modifiers is written, can be accessed only by its class and other classes in same package.
