@@ -14,3 +14,11 @@
 ## Instance Initialization Block
 * Is used to initialize the instance data member. It run each time when object of the class is created.
 * Instance itialization blocks are useful if you want to have some code run regardless of which constructor is used or if you want to do some instance initialization for anonymous classes.
+
+## Initialization Order
+1. static initialization blocks of super classes
+1. static initialization blocks of the class
+1. instance initialization blocks of super classes
+1. constructors of super classes
+1. instance initialization blocks of the class
+1. constructor of the class.
