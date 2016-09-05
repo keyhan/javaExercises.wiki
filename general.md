@@ -9,10 +9,18 @@ System.out.println(bar) // The code breaks here.
 
 # String Pool
 Basically, a string intern pool allows a runtime to save memory by preserving immutable strings in a pool so that areas of the application can reuse instances of common strings instead of creating multiple instances of it. Since String is immutable this address is never overwritten until garbage collected.
+
+When we use double quotes to create a String, it first looks for String with same value in the String pool, if found it just returns the reference else it creates a new String in the pool and then returns the reference.
+
+However using new operator, we force String class to create a new String object in heap space. We can use intern() method to put it into the pool or refer to other String object from string pool having same value.
+
+In the example below _s_ is equal to u since the double quoting is used, s and u are however are not equal.
 ```java
 String s = "a" + "bc";
 String t = "ab" + "c";
 System.out.println(s == t); // Returns true
+String u = new Stringbuilder().append("ab").append("c").toString();
+System.out.println(s == u); // Returns false
 ```
 
 # Classes
