@@ -21,9 +21,9 @@ String t = "ab" + "c";
 System.out.println(s == t); // Returns true
 String u = new Stringbuilder().append("ab").append("c").toString();
 System.out.println(s == u); // Returns false
+```
 
 Look at [here](http://www.journaldev.com/797/what-is-java-string-pool) for more information.
-```
 
 # Classes
 * Class does not need to be implemented as public, it could be package default and accessed only in the package.
