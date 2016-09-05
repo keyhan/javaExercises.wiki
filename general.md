@@ -34,3 +34,10 @@ Look at [here](http://www.journaldev.com/797/what-is-java-string-pool) for more 
 * **private**: can be accessed only within the class.
 * **protected**: can be accessed only within the class, its sub-classes and classes in the same package .
 * **package private**: No modifiers is written, can be accessed only by its class and other classes in same package.
+
+# Declaring and initialaizing variables
+You could declare multiple variables at once like
+````java
+String name, address, phone; //OK
+int age, id=0; //declared and id initialized
+````
