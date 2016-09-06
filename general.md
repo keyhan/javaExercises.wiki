@@ -51,14 +51,16 @@ pulic class Sheep {}
 ```
 
 ```java
-import com.farm.* //Accesses Sheep by asterisk
+//Accesses Sheep by asterisk
+import com.farm.* 
 public class Farmer {
 Sheep sheep;
 }
 ```
 or
 ```java
-import com.farm.Sheep //Accesses Sheep class directly
+//Accesses Sheep class directly
+import com.farm.Sheep
 public class Farmer {
 Sheep sheep;
 }
