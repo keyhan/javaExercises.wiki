@@ -1,5 +1,6 @@
 # Stream Operations
-A stream represents a sequence of elements and supports different kind of operations to perform computation upon those elements
+A stream represents a sequence of elements and supports different kind of operations to perform computation upon those elements. The stream() method returns a sequential stream where as parallelStream() method returns a parallel stream.
+Look [here](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html) for good explonation.
 
 ```java
 List<String> myList =
@@ -42,3 +43,5 @@ myList
 * forEachOrdered(action) Performs an action for each element of this stream, in the encounter order of the stream if the stream has a defined encounter order.
 * toArray returns an object array
 * toArray(IntFunction<A[]> generator)
+* reduce(a,b), example: numbers.stream().reduce(0, Integer::sum); //sums up all values in the stream.
+* 
