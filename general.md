@@ -42,7 +42,7 @@ String name, address, phone; //OK
 int age, id=0; //declared and id initialized
 ````
 
-# Packages
+# Importing Packages
 Importing package can be either all the way to the class name or pointing to the directory where the class is and then an asterisk *.
 
 ```java
@@ -65,3 +65,5 @@ public class Farmer {
 Sheep sheep;
 }
 ```
+
+* In your imports you cannot access 2 classes with the same name. But you could access one of them directly and access the other ones wildcard, this result in that all other classes in the same wildcard expected.
