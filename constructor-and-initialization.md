@@ -26,7 +26,7 @@
 ## Variable Initialization
 
 ### Local Variables
-Local variables are defined within a mmethod. They must be initialized before use. Using it uninitialized will give you the compilation error _"variable x might not hve been initialized"_.
+**Local variables** are defined within a method. They must be initialized before use. Using it uninitialized will give you the compilation error _"variable x might not hve been initialized"_.
 
 ```java
 void foo(int bar) { // bar and x are local variables
@@ -36,7 +36,10 @@ void foo(int bar) { // bar and x are local variables
 ```
 
 ### Instance and Class variables
-Class variables or fields are always _static_, which makes them shared for all instances of the class. Instance variables or fields are not static and unique for each instance of a class. Both Instance and class variables are initialized with default a value if no value has been given to them. Below is a table describing these default values:
+* **Class variables** or **class fields** are always _static_, which makes them shared for all instances of the class. 
+* **Instance variables** or **instance fields** are not static and unique for each instance of a class.
+
+Both Instance and class variables are initialized with default a value if no value has been given to them. Below is a table describing these default values:
 
 ```java
 public class Foo {
