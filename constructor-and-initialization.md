@@ -22,3 +22,34 @@
 1. constructors of super classes
 1. instance initialization blocks of the class
 1. constructor of the class.
+
+## Variable Initialization
+
+### Local Variables
+Local variables are defined within a mmethod. They must be initialized before use. Using it uninitialized will give you the compilation error _"variable x might not hve been initialized"_.
+
+```java
+void foo(int bar) { // bar and x are local variables
+ short x; // uninitialized
+
+}
+```
+
+### Instance and Class variables
+Class variables or fields are always _static_, which makes them shared for all instances of the class. Instance variables or fields are not static and unique for each instance of a class. Both Instance and class variables are initialized with default a value if no value has been given to them. Below is a table describing these default values:
+
+```java
+public class Foo {
+    static int bar; // class variable, set default to 0
+    short x; // instance variable, set default to 0
+}
+```
+
+| Type        | Default Value   
+| ------------- |:-------------:|
+| int,short,long,byte      | 0 | 
+| float, double      | 0.0 |
+| char | '\u0000'  |
+| object references | null |
+
+
