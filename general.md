@@ -41,3 +41,25 @@ You could declare multiple variables at once like
 String name, address, phone; //OK
 int age, id=0; //declared and id initialized
 ````
+
+# Packages
+Importing package can be either all the way to the class name or pointing to the directory where the class is and then an asterisk *.
+
+```java
+package com.farm
+pulic class Sheep {}
+```
+
+```java
+import com.farm.* //Accesses Sheep by asterisk
+public class Farmer {
+Sheep sheep;
+}
+```
+or
+```java
+import com.farm.Sheep //Accesses Sheep class directly
+public class Farmer {
+Sheep sheep;
+}
+```
