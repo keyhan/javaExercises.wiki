@@ -11,7 +11,7 @@
 * Use '0' prefix for octal digits, for example 010 = 8
 * Use '0X' or '0x' prefix for hexadecimal digits, for example 0x10 = 16
 * Use '0B' or '0b' prefix for binary digits, for example 0b10 = 2
-* From Java 7, you can have underscores to make digits easy to read for example "int a =1_000_000"
+* From Java 7, you can have underscores to make digits easy to read for example "int a =1_000_000" or "float b=12_544.10", for float and double the "_" should not be around or after "." sign.
 
 
 | Keyword       | Type          | Example |
