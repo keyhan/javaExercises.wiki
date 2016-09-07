@@ -1,4 +1,60 @@
-* [Post-unary operators](postunary operators)
+|Operators	|Precedence|
+| ------------- |:-------------:|
+|postfix	|expr++ expr--|
+|unary	|++expr --expr +expr -expr ~ !|
+|multiplicative	|* / %|
+|additive	|+ -|
+|shift	|<< >> >>>|
+|relational	|< > <= >= instanceof|
+|equality	|== !=|
+|bitwise AND	|&|
+|bitwise exclusive OR	|^|
+|bitwise inclusive OR	|\||
+|logical AND	|&&|
+|logical OR	| \|\||
+|ternary	| ? :|
+|assignment	|= += -= *= /= %= &= ^= \|= <<= >>= >>>=|
+
+# Assignment operators
+They look like "=" , "+="
+```java
+public void foo() {
+int i = 0;
+System.out.println(i++); // prints 0
+System.out.println(i); // prints 1
+}
+```
+
+
+# Post-fix operators
+They look like "i++" or "i--"
+```java
+public void foo() {
+int i = 0;
+System.out.println(i++); // prints 0
+System.out.println(i); // prints 1
+}
+```
+
+# Pre-unary operators
+They look like "++i" or "--i"
+```java
+public void foo() {
+int i = 0;
+System.out.println(++i); // prints 1
+System.out.println(i); // prints 1
+}
+```
+# Arithmetic operators
+```java
+public void foo() {
+int i = 1, j = 3;
+System.out.println(i + j); // prints 4
+System.out.println(i - j); // prints -2
+System.out.println(i * j); // prints 0
+System.out.println(i / j); // prints 0
+}
+```
 
 # Normal Operands
 
