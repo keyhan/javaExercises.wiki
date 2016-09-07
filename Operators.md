@@ -81,3 +81,4 @@ booleanExpression2() (and whatever side-effects it may have) is evaluated in the
 * X | Y is bitwise OR
 * X ^ Y is bitwise XOR
 
+The operators &, ^, and | are bitwise operators when the operands are primitive integral types. They are logical operators when the operands are boolean
