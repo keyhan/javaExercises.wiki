@@ -16,6 +16,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Lambda Expression](lambda expression)
 * [Java Stream API](stream api)
 * [General](general)
+* [String Manipulation](String Manipulation)
 
 
 
