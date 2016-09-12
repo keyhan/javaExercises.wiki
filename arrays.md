@@ -20,4 +20,25 @@ java.util.Arrays.binarySearch(numbers3,4);// returns -1
 int arr[][] = new int[5][5]; // int matrix with 5 rows and 5 columns
 int []arr2[] = new int[5][5];// same as above
 int[][] arr3 = new int[5][5];// same as above
+
+int [][] asymetric = {{5,12,33},{7},{18,22},{68,44}}  // Creates Asymetric Multidimensional array.
+int [][] asymetric2 = new int [2][]; // Also asymetric
+asymetric2[0] = new int[3];
+asymetric2[1] = new int[6];
+
+//To access elements in a matrix
+for(int i = 0; i < asymetric.length; ++i) {
+    int[] arr = asymetric[i];
+    for(int j = 0; i < arr.length; ++j) {
+        System.out.println(j);
+    }
+}
+
+//Easier access
+for (int[] arr : asymetric) {
+	for(int i: arr) {
+	System.out.println(i);
+	}
+}
+
 ```
