@@ -67,6 +67,16 @@ list1.add("b");
 List list2 = new ArrayList();
 list2.add("b");
 list2.add("a");
-
 list1.equals(list2); // Returns false since the order are different.
+
+Object[] objcets = list1.toArray(); // Convert to array
+String[] strings = strArrList.toArray(new String[0]); //convert to String array
+String [] arr = {"Boo","Baa","DOO"};
+List<String> list3 = Arrays.asList(arr); // This is not of type ArrayList class, but a static sized list.
+list3.add("a"); // This would fail
+list3.remove("Boo"); // This would fail
+list3.set(1,"BAA"); // Is OK
+
+List<String> list4 = Arrays.asList(5,2,3); // A simple way to create a list
+Collections.sort(list4); //(2,3,5) sorts the List.
 ```
