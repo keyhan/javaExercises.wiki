@@ -40,5 +40,33 @@ for (int[] arr : asymetric) {
 	System.out.println(i);
 	}
 }
+```
 
+# ArrayList
+Since array size is set at initialization and cannot be changed, ther ArrayList is a way to give you dynamic array, where you could resize the arry just like a builder class add new members to it.
+
+```java
+List<String> strArrList = new ArrayList<String>();
+strArrList.add("Stockholm"); //ADD
+strArrList.add(1,"Sweden"); //ADD
+strArrList.remove("Sweden"); // removes first "Sweden" and returns true
+strArrList.contains("Sweden"); //returns false since Stockholm has been removed
+strArrList.remove(0); // returns "Stockholm" and removes it from array
+strArrList.remove("HMM"); // returns false
+strArrList.isEmpty(); //returns true since array is now empty
+strArrList.size(); //returns 0 since no String in the array
+
+List allArrList = new ArrayList(); //OK to mix in here
+allArrList.add("Stockholm");
+allArrList.add(11728);
+allArrList.clear(); //empties whole ArrayList
+
+List list1 = new ArrayList();
+list1.add("a");
+list1.add("b");
+List list2 = new ArrayList();
+list2.add("b");
+list2.add("a");
+
+list1.equals(list2); // Returns false since the order are different.
 ```
