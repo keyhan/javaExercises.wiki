@@ -1,5 +1,23 @@
 * Get size by: arr.length
 * CORRECT ARRAY initiation:
-    - int arr[][] = new int[5][5];
-    - int []arr[] = new int[5][5];
-    - int[][] arr = new int[5][5];
+```java
+int [] numbers = new int[7]; // Get an int array with size 7;
+int numbers2[] = new int[] {1, 33, 12, 55}; //Init array imediately
+int numbers3 [] = {1, 33, 12, 55}; //This is correct too
+
+java.util.Arrays.toString(numbers3); // This would print an array nicely
+java.util.Arrays.sort(numbers3);// 1,12,33,55 sorts natuarally
+//Before calling binarySearch, sort must be called other wise the search outcome
+//would not be predictable.
+java.util.Arrays.binarySearch(numbers3,33);// returns 2 since 33 is now third member
+//If the value does no exist it would place it in correct place in array and show the index
+//with a "-" for example 
+java.util.Arrays.binarySearch(numbers3,4);// returns -1 
+```
+
+# Multidimentional Arrays
+```java
+int arr[][] = new int[5][5]; // int matrix with 5 rows and 5 columns
+int []arr2[] = new int[5][5];// same as above
+int[][] arr3 = new int[5][5];// same as above
+```
