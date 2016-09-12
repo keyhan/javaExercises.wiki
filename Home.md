@@ -17,6 +17,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Java Stream API](stream api)
 * [General](general)
 * [String Manipulation](String Manipulation)
+* [Date, Time and Calendar](Date, Time and Calendar)
 
 
 
