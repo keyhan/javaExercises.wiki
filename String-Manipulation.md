@@ -1,7 +1,7 @@
 # String class
 String class is imutable.
 
-# String Concatenation
+## String Concatenation
 
 ```java
 System.out.println("A" + " B"); // "A B"
@@ -13,10 +13,10 @@ a += 33; // "AB33"
 a += true; // "AB33true"
 ```
 
-# length
+## length
 The length field returns length of the string.
 
-# charAt(int index)
+## charAt(int index)
 Returns the character at the given index.
 
 
