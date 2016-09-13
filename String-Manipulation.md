@@ -1,3 +1,6 @@
+# String class
+String class is imutable.
+
 # String Concatenation
 
 ```java
@@ -5,8 +8,9 @@ System.out.println("A" + " B"); // "A B"
 System.out.println(2 + "A" + "B"); // "2AB"
 System.out.println(2 + 5 + "AB"); // "7AB"
 String a = "A";
-a += "B"
-System.out.println("a"); //"AB"
+a += "B"; // "AB"
+a += 33; // "AB33"
+a += true; // "AB33true"
 ```
 
 # length()
@@ -16,5 +20,5 @@ Returns length of the string
 Returns the character at the given index.
 
 
-
-
+# StringBuilder
+StringBuilder class is mutable and not threadsafe
