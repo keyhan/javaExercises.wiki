@@ -13,8 +13,8 @@ a += 33; // "AB33"
 a += true; // "AB33true"
 ```
 
-# length()
-Returns length of the string
+# length
+The length field returns length of the string.
 
 # charAt(int index)
 Returns the character at the given index.
