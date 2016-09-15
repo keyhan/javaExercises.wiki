@@ -51,8 +51,32 @@ Method example
 // parameters = x and y
 // exceptions = FormatException
 public static int findMax(String x, String y) throws FormatException {
-int result;
-// Some code
-return result;
+    int result;
+    // Some code
+    return result;
 }
 ```
+# Varargs
+* Variable argument (vararg) is an array of arguments in parameter list.
+* Must be the last parameter in parameter list.
+```java
+private void printNames(String lastName, String... firstNames) {
+    for (String firstName : firstNames) {
+        System.out.println(firstName + " " + lastName);
+    }
+}
+
+public void testFamily() {
+    printNames("Kennedy","John", "Jack", "Robert"); //1
+    printNames("Kennedy",new String[]{"John", "Jack", "Robert"}); //2
+    printNames("Kennedy", null); //3 NullpointerException
+}
+// 1 and 2 Results in prnting lines below.
+// John Kennedy
+// Jack Kennedy
+// Robert Kennedy
+```
+
+# Static methods and fields.
+* Static field and method can be called even for null objects, they behave the same.
+* Static member cannot call instance member. IMPORTANT
