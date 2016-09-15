@@ -80,3 +80,59 @@ public void testFamily() {
 # Static methods and fields.
 * Static field and method can be called even for null objects, they behave the same.
 * Static member cannot call instance member. IMPORTANT
+
+# pass by value
+In java the data is passed by value and not reference. It means that when calling a method the value of the parameters are copied.
+
+```java
+.
+.
+int a = 1;
+changeVal(a);
+System.out.println(a); // still 1
+String b = "Adam";
+changeStr(b);
+System.out.println(b); // still Adam
+StringBuilder c = "Adam";
+changeStrBuilder(c);
+System.out.println(c); // Changed to madA
+.
+.
+
+void changeVal(int a) {
+    a = 10;
+}
+
+void changeStr(String b) {
+    b = "Bert";
+}
+
+void changeStrBuilder(StringBuilder c) {
+    c.reverse();
+}
+
+```
+
+# Overloading
+
+```java
+public void fly(int n){}
+public int fly(int n){} // DOES NOT COMPILE
+public static void fly(int n){} // DOES NOT COMPILE
+public void fly(short n){} //OK
+
+public void fly(int[] l){}
+public void fly(int... l){} // DOES NOT COMPILE
+```
+# Autoboxing
+```java
+public void foo(int i, int j) {} // 1
+public void foo(long i, long j) {} // 1
+public void foo(Integer i, Integer j) {} // 1
+public void foo(int... nums) {} // 1
+
+public static void main(String... args) {
+    foo(12, 13); // autoboxes to method at 1 if no foo(int i) exist.
+}
+
+```
