@@ -126,13 +126,13 @@ public void fly(int... l){} // DOES NOT COMPILE
 ```
 # Autoboxing
 ```java
-public void foo(int i, int j) {} // 1
-public void foo(long i, long j) {} // 1
-public void foo(Integer i, Integer j) {} // 1
-public void foo(int... nums) {} // 1
+public void foo(int i, int j) {} // 1st choice
+public void foo(long i, long j) {} // 2nd choice
+public void foo(Integer i, Integer j) {} // 3rd choice
+public void foo(int... nums) {} // 4th choice
 
 public static void main(String... args) {
-    foo(12, 13); // autoboxes to method at 1 if no foo(int i) exist.
+    foo(12, 13); // Look above for matches
 }
 
 ```
