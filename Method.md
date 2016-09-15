@@ -40,3 +40,19 @@ The java type that is returned from the method, it could be a simple type like _
 
 ## Body
 * Is surrounded by _{}_
+
+## Example
+Method example
+```java
+// Access modifier = public
+// Optional Modifier = static
+// Return type = int
+// method name = findMax
+// parameters = x and y
+// exceptions = FormatException
+public static int findMax(String x, String y) throws FormatException {
+int result;
+// Some code
+return result;
+}
+```
