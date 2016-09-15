@@ -18,6 +18,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [General](general)
 * [String Manipulation](String Manipulation)
 * [Date, Time and Calendar](Date, Time and Calendar)
+* [Method](Method)
 
 
 
