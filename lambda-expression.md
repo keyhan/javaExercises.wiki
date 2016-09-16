@@ -10,6 +10,6 @@ private int findByOperation(String[] input, DOperation operation) {
 public void main(String[] args) {
     int[] input = new int[]{4,16,32,33};
     int result =  findByOperation(input, a -> Arrays.stream(a).max().getAsInt());
-    System.out.println(result)// prints 33
+    System.out.println(result);// prints 33
 }
 ```
