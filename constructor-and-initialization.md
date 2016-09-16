@@ -32,9 +32,9 @@ public class Person{
 
 ## Initialization Order
 1. static initialization blocks of super classes
-1. static initialization blocks of the class
 1. instance initialization blocks of super classes
 1. constructors of super classes
+1. static initialization blocks of the class
 1. instance initialization blocks of the class
 1. constructor of the class.
 
