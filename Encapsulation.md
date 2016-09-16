@@ -11,6 +11,7 @@ public class PersonFactory {
         Person person = new Person();
         person.age = 5555; //bad input
         person.name = o45fi0+i+sd0; //bad input
+        return person;
     }
 }
 ```
@@ -34,13 +35,11 @@ public class Person{
 
 }
 
-
-
 public class PersonFactory {
     public Person create() {
         Person person = new Person();
-        person.age = 5555; //bad input
-        person.name = o45fi0+i+sd0; //bad input
+        person.setAge(5555); //EXCEPTION
+        person.setName(o45fi0+i+sd0); //bad input EXCEPTION
     }
 }
 ```
