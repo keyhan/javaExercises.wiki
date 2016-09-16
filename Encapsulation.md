@@ -43,7 +43,7 @@ public class PersonFactory {
     }
 }
 ```
-Immutibility by Encapsulation:
+# Immutibility by Encapsulation:
 * Making a class immutable. By not providing getter to its fields, that are all private.
     * Be careful so that the field is immutable or is a basic type.
 
