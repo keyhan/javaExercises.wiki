@@ -130,9 +130,10 @@ public void foo(int i, int j) {} // 1st choice
 public void foo(long i, long j) {} // 2nd choice
 public void foo(Integer i, Integer j) {} // 3rd choice
 public void foo(int... nums) {} // 4th choice
+public void foo(Long i, Long j) {} // NO CHOICE, Can not handle 2 steps, only change to long and not Long.
 
-public static void main(String... args) {
+public static void main(String[] args) {
     foo(12, 13); // Look above for matches
 }
-
 ```
+
