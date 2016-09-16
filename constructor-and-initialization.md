@@ -3,6 +3,21 @@
 * A constructor must have the same name as the class, hence a is not a constructor.
 * It must not return any value, hence c is not correct. A constructor cannot be declared abstract or final.
 * Constructor parameter cannot be void.
+* After a constructor call is finished, all the final constants has been initialized and cannot be changed.
+
+## Overloading
+```java
+public class Person{
+    public Person(String name, int age) { //1
+        this.name = name;
+        this.age = age;
+    }
+
+    public Person(String name) {
+        this(name,0); //calling constructor at 1
+    }
+}
+```
 
 # Initialization
 
