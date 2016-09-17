@@ -20,7 +20,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Date, Time and Calendar](Date, Time and Calendar)
 * [Method](Method)
 * [Encapsulation](Encapsulation)
-
+* [Class](Class)
 
 
 
