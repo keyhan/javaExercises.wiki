@@ -21,6 +21,8 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Method](Method)
 * [Encapsulation](Encapsulation)
 * [Class](Class)
+* [Interface](Interface)
+* [Casting](Casting)
 
 
 
