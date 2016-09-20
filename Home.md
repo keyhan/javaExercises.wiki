@@ -23,6 +23,7 @@ Welcome to the javaExercises wiki! Here I will document different Parts of Java 
 * [Class](Class)
 * [Interface](Interface)
 * [Casting](Casting)
+* [Exception](Exception)
 
 
 
