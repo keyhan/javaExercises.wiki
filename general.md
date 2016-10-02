@@ -35,6 +35,28 @@ Look at [here](http://www.journaldev.com/797/what-is-java-string-pool) for more 
 * **protected**: can be accessed only within the class, its sub-classes and classes in the same package .
 * **package private**: No modifiers is written, can be accessed only by its class and other classes in same package.
 
+## _protected_ modifier
+The _protected_ modifier allows the methods and fields of the class to be available to its subclass, but only be accessed by referencing subclass.
+```java
+package a;
+public class AB {
+protected void method foo() {}
+}
+
+package b;
+public class ABBA extends AB {
+
+public void bar() {
+new AB().foo(); // NOK
+new ABBA().foo(); // is OK
+new BAC().foo(); // Poor design but code is OK
+}
+}
+
+package b;
+public class BAC extends ABBA{}
+```
+
 # Declaring and initialaizing variables
 You could declare multiple variables at once like
 ````java
